@@ -1,6 +1,6 @@
 # Simple CPU Simulator
 
-This project is a simple CPU simulator created for an ASOC (student association) workshop. It simulates a basic Von Neumann architecture CPU, including registers, memory, and a simple instruction set. The main goal of this project is to provide a hands-on example to understand the fundamental concepts of computer architecture.
+This project is a simple CPU simulator created by the BlackL group for an ASOC workshop. It simulates a basic Von Neumann architecture CPU, including registers, memory, and a simple instruction set. The main goal of this project is to provide a hands-on example to understand the fundamental concepts of computer architecture.
 
 ## Getting Started
 
